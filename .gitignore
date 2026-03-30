@@ -1,0 +1,9 @@
+node_modules
+.env
+.env.local
+.env*.local
+movie-memory/.env
+movie-memory/.env.local
+movie-memory/.next/
+movie-memory/node_modules/
+*.pdf
